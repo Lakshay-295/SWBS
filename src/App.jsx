@@ -5,25 +5,47 @@ const NAV_LINKS = ["About", "Research", "Publications", "Team", "Contact"];
 const PUBLICATIONS = [
   {
     title: "Wireless Silent Speech Interface Using Multi-Channel Textile EMG Sensors Integrated into headphones",
-    journal: "IEEE Transactions on Instrumentation and Measurement,  doi: 10.1109/TIM.2025.3583386"
+    journal: "IEEE Transactions on Instrumentation and Measurement"
     year: "2026",",
     tag: "Flagship",
     color: "#0ea5e9",
   },
   {
     title: "Textile‑based electrodes for long‑term electrocardiogram monitoring",
-    journal: "Journal of Materials Science: Materials in Electronic",
+    journal: "Journal of Materials Science: Materials in Electronics",
     year: "2025",
     tag: "Healthcare",
     color: "#6366f1",
   },
   {
-    title: "Flexible EMG Interfaces for Assistive Communication",
-    journal: "Biosensors and Bioelectronics",
-    year: "2025",
+    title: "Biocompatible Light Guide-Assisted wearable Devices for Enhanced UV Light Delivery in  Deep Skin",
+    journal: "Advanced Functional Materials",
+    year: "2021",
+    tag: "wearable device",
+    color: "#14b8a6",
+  },
+{
+    title: "Wireless multilateral devices for optogenetic studies of individual and social behaviors",
+    journal: "Nature Neuroscience",
+    year: "2021",
     tag: "Neurotech",
     color: "#14b8a6",
   },
+{
+    title: "Sweat-activated microfluidic batteries as biocompatible, flexible energy sources for epidermal electronics",
+    journal: "Nature Electronics",
+    year: "2020",
+    tag: "Wearable device",
+    color: "#14b8a6",
+  },
+  {
+    title: "Fabrication of three dimensional patterns of wide dimensional range using microbes and their applications.",
+    journal: "Scientific Reports",
+    year: "2015",
+    tag: "Unconventional fabrication",
+    color: "#14b8a6",
+  },
+  
 ];
 
 const RESEARCH_AREAS = [

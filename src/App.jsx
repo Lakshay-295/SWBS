@@ -4,15 +4,15 @@ const NAV_LINKS = ["About", "Research", "Publications", "Team", "Contact"];
 
 const PUBLICATIONS = [
   {
-    title: "Soft Wearable Interfaces for Silent Speech Recognition",
-    journal: "IEEE Sensors Journal",
-    year: "2026",
+    title: "Wireless Silent Speech Interface Using Multi-Channel Textile EMG Sensors Integrated into headphones",
+    journal: "IEEE Transactions on Instrumentation and Measurement,  doi: 10.1109/TIM.2025.3583386"
+    year: "2026",",
     tag: "Flagship",
     color: "#0ea5e9",
   },
   {
-    title: "Skin-Compatible Bioelectronic Systems for Rehabilitation",
-    journal: "Advanced Healthcare Materials",
+    title: "Textile‑based electrodes for long‑term electrocardiogram monitoring",
+    journal: "Journal of Materials Science: Materials in Electronic",
     year: "2025",
     tag: "Healthcare",
     color: "#6366f1",

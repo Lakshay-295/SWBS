@@ -5,8 +5,8 @@ const NAV_LINKS = ["About", "Research", "Publications", "Team", "Contact"];
 const PUBLICATIONS = [
   {
     title: "Wireless Silent Speech Interface Using Multi-Channel Textile EMG Sensors Integrated into headphones",
-    journal: "IEEE Transactions on Instrumentation and Measurement"
-    year: "2026",",
+    journal: "IEEE Transactions on Instrumentation and Measurement",
+    year: "2026",
     tag: "Flagship",
     color: "#0ea5e9",
   },
